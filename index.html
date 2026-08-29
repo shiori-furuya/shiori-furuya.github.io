@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Planner Privacy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Sans+JP:wght@400;500&display=swap">
+<style>
+  :root {
+    --bg: #f4f6f8;
+    --surface: #ffffff;
+    --text: #1c222b;
+    --text-muted: #545e6b;
+    --accent: #2c4870;
+    --accent-soft: #e7ecf3;
+    --rule: #dde2e8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "IBM Plex Sans JP", "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 6rem;
+  }
+  header.hero {
+    margin-bottom: 3rem;
+  }
+  .eyebrow {
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 500;
+    margin: 0 0 0.9rem;
+  }
+  h1 {
+    font-family: "Source Serif 4", serif;
+    font-weight: 600;
+    font-size: clamp(1.8rem, 4vw, 2.4rem);
+    line-height: 1.3;
+    margin: 0 0 0.6rem;
+    text-wrap: balance;
+    color: var(--text);
+  }
+  .lede {
+    color: var(--text-muted);
+    font-size: 1.02rem;
+    max-width: 46ch;
+    margin: 0;
+  }
+  .updated {
+    margin-top: 1.4rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  section {
+    margin-top: 2.6rem;
+  }
+  section h2 {
+    font-family: "Source Serif 4", serif;
+    font-weight: 600;
+    font-size: 1.25rem;
+    margin: 0 0 0.9rem;
+    color: var(--text);
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+  }
+  section h2 .num {
+    font-size: 0.8rem;
+    color: var(--accent);
+    font-family: "IBM Plex Sans JP", sans-serif;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.04em;
+  }
+  section p, section li {
+    color: var(--text);
+    font-size: 0.98rem;
+  }
+  section p + p { margin-top: 0.9rem; }
+  ul {
+    margin: 0.6rem 0 0;
+    padding-left: 1.2rem;
+  }
+  li + li { margin-top: 0.5rem; }
+  strong { font-weight: 500; color: var(--text); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 1.3rem 1.5rem;
+  }
+  .scope-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.55rem 0;
+    border-bottom: 1px solid var(--rule);
+    font-size: 0.92rem;
+  }
+  .scope-row:last-child { border-bottom: none; }
+  .scope-row .label { color: var(--text-muted); }
+  .scope-row .value {
+    text-align: right;
+    font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+    font-size: 0.82rem;
+    color: var(--accent);
+    word-break: break-all;
+  }
+  .divider {
+    border: none;
+    border-top: 1px solid var(--rule);
+    margin: 3rem 0 0;
+  }
+  footer {
+    margin-top: 2.6rem;
+    padding-top: 1.6rem;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 480px) {
+    .page { padding: 3rem 1.25rem 4rem; }
+    .scope-row { flex-direction: column; }
+    .scope-row .value { text-align: left; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <p class="eyebrow">study planner</p>
+    <h1>プライバシーポリシー</h1>
+    <p class="lede">学習計画プランナー(study planner)は、個人の司法試験学習の予定管理のために開発・利用している非公開の個人用アプリケーションです。このページでは、本アプリが取得・利用する情報について説明します。</p>
+    <p class="updated">最終更新: 2026年8月29日</p>
+  </header>
+
+  <section>
+    <h2><span class="num">01</span>このアプリについて</h2>
+    <p>study plannerは、開発者本人が自分の学習スケジュールを管理するために作成した、単一ユーザー専用のツールです。一般公開や第三者への提供は行っておらず、開発者本人のみが利用します。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span>取得する情報</h2>
+    <p>本アプリはGoogleアカウントとの連携(OAuth)により、Googleカレンダーへの以下のアクセス権限を要求します。</p>
+    <div class="card" style="margin-top: 1rem;">
+      <div class="scope-row">
+        <span class="label">要求するスコープ</span>
+        <span class="value">https://www.googleapis.com/auth/calendar</span>
+      </div>
+      <div class="scope-row">
+        <span class="label">用途</span>
+        <span class="value" style="font-family: inherit; text-align: right;">既存の予定の読み取り・学習予定の書き出し</span>
+      </div>
+    </div>
+    <p>取得するのは、予定の重複を避けるための既存カレンダー予定の読み取りと、本アプリが計算した学習スケジュールを専用カレンダーへ書き出すために必要な範囲のみです。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span>情報の保存・利用目的</h2>
+    <ul>
+      <li>取得したカレンダー情報は、開発者本人が管理する環境のローカルデータベースにのみ保存されます。</li>
+      <li>広告表示や分析、マーケティング目的での利用は一切行いません。</li>
+      <li>第三者への販売・共有・提供は一切行いません。</li>
+      <li>取得した情報は、本アプリ内でのスケジュール計算・表示以外の目的には使用しません。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">04</span>データの削除・連携解除</h2>
+    <p>アプリの設定画面からいつでもGoogleカレンダー連携を解除できます。連携を解除すると、保存されているアクセストークンは削除されます。</p>
+    <p>Googleアカウント側の<a href="https://myaccount.google.com/permissions" style="color: #2c4870;">アクセス権のあるサードパーティアプリ</a>の設定からも、いつでもアクセスを取り消せます。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">05</span>お問い合わせ</h2>
+    <p>本アプリに関するお問い合わせは、下記のメールアドレスまでご連絡ください。</p>
+  </section>
+
+  <hr class="divider">
+
+  <footer>
+    <span>study planner — 個人用学習計画アプリ</span>
+    <a href="mailto:shiorina.f.raschan@gmail.com">shiorina.f.raschan@gmail.com</a>
+  </footer>
+</div>
+</body>
+</html>
